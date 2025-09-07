@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**maryamd-dot/maryamd-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7DF9FF&center=true&width=300&lines=Welcome!)](https://git.io/typing-svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+
+</br>
+
+## About Me
+
+🌱 Currently learning **Front-end development**</br>
+📌 Sharing my journey and projects in tech  </br>
+
+</br>
+
+## 🚀 Skills
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind" />
+</p>
+
+
+</br>
+
+## 📊 Learning Progress
+
+At the beginning of my journey with:  
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,react" />
+</p>
+
